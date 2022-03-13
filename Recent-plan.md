@@ -13,7 +13,7 @@ https://github.com/alibaba/druid
 
 
 ### TODO:
-1. [closed] Build code structure.
+1. [Closed] Build code structure.
 2. [Working] Define basic keywords and implement the tokenizer.
 3. Parse basic keywords, data type, value, table, column, expression, clauses.
 4. Parse SELECT, UPDATE, DELETE, INSERT, TRUNCATE syntaxes under standard SQL, it contains with clause.
